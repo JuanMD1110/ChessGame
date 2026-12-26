@@ -13,20 +13,20 @@ fn main() {
         let mut d = rl.begin_drawing(&thread);
         d.clear_background(Color::WHITE);
 
-        //     create_board(&mut d);
+        create_board(&mut d);
     }
 }
 
-// fn create_board(d: &mut RaylibDrawHandle) {
-//     for i in 0..10 {
-//         for j in 0..10 {
-//             if i % 2 == 0 && j % 2 != 0 {
-//                 d.draw_rectangle(100 * i, 100 * j, 100, 100, Color::BLACK);
-//             }
-//
-//             if i % 2 != 0 && j % 2 == 0 {
-//                 d.draw_rectangle(100 * i, 100 * j, 100, 100, Color::BLACK);
-//             }
-//         }
-//     }
-// }
+fn create_board(d: &mut RaylibDrawHandle) {
+    for i in 0..10 {
+        for j in 0..10 {
+            if i % 2 == 0 && j % 2 != 0 {
+                d.draw_rectangle(100 * i, 100 * j, 100, 100, Color::BLACK);
+            }
+
+            if i % 2 != 0 && j % 2 == 0 {
+                d.draw_rectangle(100 * i, 100 * j, 100, 100, Color::BLACK);
+            }
+        }
+    }
+}
